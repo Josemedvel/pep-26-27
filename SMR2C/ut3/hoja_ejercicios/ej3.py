@@ -26,7 +26,8 @@ if encontrado:
     nick = input("Enhorabuena has acertado, ingresa tu nick:\t")
     with open("highscores.txt", "a",encoding="utf-8") as f:
         f.write(f"{nick}\t{intento}\tINTENTOS\n")
-
+else:
+    print("GAME OVER")
 
 
 
